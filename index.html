@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com; font-src 'self' data: https://cdn.jsdelivr.net https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' blob: https:; connect-src 'self' https:; worker-src 'self' blob:; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Snow World · 스키장 기상</title>
+<meta name="description" content="국내 스키장 12곳의 실시간 기상, 주간·월간 날씨 비교, 관측 적설 — 기상청 데이터 기반">
+<meta name="theme-color" content="#F0F7FF">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Snow World">
+<meta property="og:title" content="Snow World · 스키장 기상">
+<meta property="og:description" content="국내 스키장 12곳의 실시간 기상, 슬로프 개방, 주간·월간 날씨 비교">
+<meta property="og:url" content="https://snow.s3colt.xyz/">
+<meta property="og:image" content="https://snow.s3colt.xyz/og.jpg">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1000">
+<meta property="og:image:alt" content="눈 덮인 스키장 산장과 '설레임' 글씨">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://snow.s3colt.xyz/og.jpg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" integrity="sha384-GIdEBaqGN9mNkDkMkzMHW8EKUqtpPIe/sLj1X7DIrnc9uPtLROJgmuDlh+3rBw0j" crossorigin="anonymous">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#/">Snow <b>World</b></a>
+    <nav class="nav" aria-label="주요 화면">
+      <a href="#/" data-nav="overview">개요</a>
+      <a href="#/forecast" data-nav="forecast">날씨 비교</a>
+    </nav>
+    <nav class="rs-bar" id="resort-bar" aria-label="스키장 바로가기"></nav>
+    <div class="hdr-meta">
+      <span class="eyebrow upd" id="updated">—</span>
+      <span class="badge" id="mode">…</span>
+      <button class="btn" id="theme" type="button" aria-label="화면 테마">◐</button>
+      <button class="btn" id="refresh" type="button" aria-label="데이터 새로고침">↻</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="banner"></div>
+  <div id="view-overview" class="view"><div class="state">불러오는 중…</div></div>
+  <div id="view-forecast" class="view" hidden></div>
+  <div id="view-detail" class="view" hidden></div>
+  <details class="errors" id="errors" hidden><summary>데이터 수집 경고</summary><div id="errors-body"></div></details>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 s3colt · 데이터: 기상청 API허브</p>
+  </div>
+</footer>
+
+<div class="tip" id="tip" role="tooltip"></div>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" hidden aria-label="날짜별 상세" tabindex="-1"></aside>
+
+<script src="app.js"></script>
+</body>
+</html>
