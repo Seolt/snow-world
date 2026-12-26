@@ -1,0 +1,17 @@
+{
+  "name": "Snow World · 스키장 기상",
+  "short_name": "Snow World",
+  "description": "국내 스키장 12곳의 실시간 기상, 슬로프 개방, 주간·월간 날씨 비교",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F0F7FF",
+  "theme_color": "#F0F7FF",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

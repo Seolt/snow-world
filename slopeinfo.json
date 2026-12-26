@@ -1,0 +1,3779 @@
+{
+ "yongpyong": {
+  "page": "https://www.yongpyong.co.kr/kor/skiNboard/slope/slopeMap.do",
+  "images": [
+   {
+    "url": "https://www.yongpyong.co.kr/images/kor/skiNboard/img_slope01.png",
+    "label": "슬로프별 위치",
+    "width": 920,
+    "height": 549,
+    "hashed": false,
+    "hotlink": true,
+    "local": "offmaps/yongpyong-0.jpg"
+   },
+   {
+    "url": "https://www.yongpyong.co.kr/images/kor/skiNboard/img_slope02.png",
+    "label": "리프트별 위치",
+    "width": 920,
+    "height": 549,
+    "hashed": false,
+    "hotlink": true,
+    "local": "offmaps/yongpyong-1.jpg"
+   },
+   {
+    "url": "https://www.yongpyong.co.kr/images/kor/skiNboard/img_slope03.png",
+    "label": "스키 부대시설",
+    "width": 920,
+    "height": 549,
+    "hashed": false,
+    "hotlink": true,
+    "local": "offmaps/yongpyong-2.jpg"
+   }
+  ],
+  "links": [],
+  "specs": [
+   {
+    "name": "옐로우",
+    "length_m": 600,
+    "vertical_m": 61,
+    "avg_gradient_deg": 6.8,
+    "max_gradient_deg": 9.6,
+    "lifts": [
+     "옐로우"
+    ]
+   },
+   {
+    "name": "뉴옐로우",
+    "length_m": 350,
+    "vertical_m": 60,
+    "avg_gradient_deg": 6.3,
+    "max_gradient_deg": 9.6,
+    "lifts": [
+     "옐로우",
+     "뉴옐로우"
+    ]
+   },
+   {
+    "name": "핑크",
+    "length_m": 600,
+    "vertical_m": 91,
+    "avg_gradient_deg": 8.0,
+    "max_gradient_deg": 13.0,
+    "lifts": [
+     "옐로우",
+     "핑크"
+    ]
+   },
+   {
+    "name": "메가그린",
+    "length_m": 1000,
+    "vertical_m": 108,
+    "avg_gradient_deg": 8.5,
+    "max_gradient_deg": 15.6,
+    "lifts": [
+     "메가그린"
+    ]
+   },
+   {
+    "name": "레드파라다이스",
+    "length_m": 1000,
+    "vertical_m": 150,
+    "avg_gradient_deg": 12.4,
+    "max_gradient_deg": 20.3,
+    "lifts": [
+     "레드",
+     "뉴레드",
+     "블루"
+    ]
+   },
+   {
+    "name": "골드파라다이스",
+    "length_m": 1520,
+    "vertical_m": 222,
+    "avg_gradient_deg": 7.97,
+    "max_gradient_deg": 11.9,
+    "lifts": [
+     "골드"
+    ]
+   },
+   {
+    "name": "실버파라다이스",
+    "length_m": 1460,
+    "vertical_m": 269,
+    "avg_gradient_deg": 10.2,
+    "max_gradient_deg": 16.2,
+    "lifts": [
+     "실버"
+    ]
+   },
+   {
+    "name": "레인보우파라다이스",
+    "length_m": 5600,
+    "vertical_m": 702,
+    "avg_gradient_deg": 7.4,
+    "max_gradient_deg": 14.6,
+    "lifts": [
+     "발왕산관광케이블카"
+    ]
+   },
+   {
+    "name": "골드환타스틱",
+    "length_m": 1850,
+    "vertical_m": 333,
+    "avg_gradient_deg": 10.2,
+    "max_gradient_deg": 18.3,
+    "lifts": [
+     "골드"
+    ]
+   },
+   {
+    "name": "골드밸리",
+    "length_m": 1850,
+    "vertical_m": 333,
+    "avg_gradient_deg": 11.3,
+    "max_gradient_deg": 23.3,
+    "lifts": [
+     "골드"
+    ]
+   },
+   {
+    "name": "뉴레드",
+    "length_m": 500,
+    "vertical_m": 194,
+    "avg_gradient_deg": 19.8,
+    "max_gradient_deg": 22.8,
+    "lifts": [
+     "레드",
+     "뉴레드"
+    ]
+   },
+   {
+    "name": "블루",
+    "length_m": 300,
+    "vertical_m": 80,
+    "avg_gradient_deg": 16.2,
+    "lifts": [
+     "블루",
+     "레드"
+    ]
+   },
+   {
+    "name": "레인보우4",
+    "length_m": 635,
+    "vertical_m": 180,
+    "avg_gradient_deg": 15.6,
+    "max_gradient_deg": 24.7,
+    "lifts": [
+     "발왕산관광케이블카"
+    ]
+   },
+   {
+    "name": "레드",
+    "length_m": 1000,
+    "vertical_m": 194,
+    "avg_gradient_deg": 11.9,
+    "max_gradient_deg": 26.6,
+    "lifts": [
+     "골드",
+     "뉴레드"
+    ]
+   },
+   {
+    "name": "실버",
+    "length_m": 1000,
+    "vertical_m": 263,
+    "avg_gradient_deg": 16.2,
+    "max_gradient_deg": 26.1,
+    "lifts": [
+     "실버"
+    ]
+   },
+   {
+    "name": "뉴골드",
+    "length_m": 650,
+    "vertical_m": 180,
+    "avg_gradient_deg": 17.2,
+    "max_gradient_deg": 25.2,
+    "lifts": [
+     "뉴골드"
+    ]
+   }
+  ],
+  "features": [
+   {
+    "k": "slope",
+    "n": "골드환타스틱",
+    "x": 0.2101,
+    "y": 0.3398,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "골드밸리",
+    "x": 0.3,
+    "y": 0.3058,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "골드파라다이스",
+    "x": 0.3493,
+    "y": 0.3337,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "레인보우파라다이스",
+    "x": 0.5486,
+    "y": 0.3701,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "실버파라다이스",
+    "x": 0.5768,
+    "y": 0.5218,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "레인보우1",
+    "x": 0.6094,
+    "y": 0.2852,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "레인보우2",
+    "x": 0.6964,
+    "y": 0.2913,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "레인보우3",
+    "x": 0.7812,
+    "y": 0.2816,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "레인보우4",
+    "x": 0.8384,
+    "y": 0.2816,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "뉴골드",
+    "x": 0.3007,
+    "y": 0.5073,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "레드파라다이스",
+    "x": 0.2862,
+    "y": 0.5947,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "레드",
+    "x": 0.3167,
+    "y": 0.7306,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "뉴레드",
+    "x": 0.3739,
+    "y": 0.6942,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "블루",
+    "x": 0.4188,
+    "y": 0.6893,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "핑크",
+    "x": 0.3623,
+    "y": 0.8459,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "옐로우",
+    "x": 0.4297,
+    "y": 0.8896,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "드래곤파크",
+    "x": 0.6,
+    "y": 0.7184,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "메가그린",
+    "x": 0.6877,
+    "y": 0.7864,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "실버",
+    "x": 0.7225,
+    "y": 0.5583,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "사계절썰매장",
+    "x": 0.5043,
+    "y": 0.9345,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "골드(1)",
+    "x": 0.2174,
+    "y": 0.3398,
+    "i": 1,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "뉴골드(2)",
+    "x": 0.2283,
+    "y": 0.5583,
+    "i": 1,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "브릿지(3)",
+    "x": 0.1993,
+    "y": 0.6432,
+    "i": 1,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "레드(4)",
+    "x": 0.2899,
+    "y": 0.6735,
+    "i": 1,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "뉴레드(5)",
+    "x": 0.3514,
+    "y": 0.7621,
+    "i": 1,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "블루(6)",
+    "x": 0.4384,
+    "y": 0.716,
+    "i": 1,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "핑크(7)",
+    "x": 0.3188,
+    "y": 0.8896,
+    "i": 1,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "옐로우(8)",
+    "x": 0.4246,
+    "y": 0.9223,
+    "i": 1,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "뉴옐로우(9)",
+    "x": 0.4428,
+    "y": 0.8568,
+    "i": 1,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "실버(10)",
+    "x": 0.5877,
+    "y": 0.5886,
+    "i": 1,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "뉴그린(11)",
+    "x": 0.7145,
+    "y": 0.682,
+    "i": 1,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "그린(12)",
+    "x": 0.7094,
+    "y": 0.8167,
+    "i": 1,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "발왕산 관광케이블카(13)",
+    "x": 0.4862,
+    "y": 0.4248,
+    "i": 1,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "레인보우(14)",
+    "x": 0.6964,
+    "y": 0.2646,
+    "i": 1,
+    "src": "manual"
+   }
+  ],
+  "note": "제원: /kor/skiNboard/slope/introduce.do. PDF 슬로프맵은 사이트에서 직접 접근 불가(403)"
+ },
+ "alpensia": {
+  "page": "https://www.alpensia.com/ski/introduction-slope.do",
+  "images": [
+   {
+    "url": "https://www.alpensia.com/images/ski/place_slope.jpg",
+    "label": "슬로프 맵",
+    "width": 1200,
+    "height": 678,
+    "hashed": false,
+    "hotlink": true,
+    "local": "offmaps/alpensia-0.jpg",
+    "overlays": [
+     {
+      "url": "https://www.alpensia.com/images/ski/slope_line_01.png"
+     },
+     {
+      "url": "https://www.alpensia.com/images/ski/slope_line_02.png"
+     },
+     {
+      "url": "https://www.alpensia.com/images/ski/slope_line_03.png"
+     },
+     {
+      "url": "https://www.alpensia.com/images/ski/slope_line_04.png"
+     },
+     {
+      "url": "https://www.alpensia.com/images/ski/slope_line_05.png"
+     },
+     {
+      "url": "https://www.alpensia.com/images/ski/slope_line_06.png"
+     }
+    ],
+    "overlay_note": "경로: 공식 사이트 슬로프별 경로 이미지(01 알파 ~ 06 폭스트롯)를 겹쳐 그림"
+   }
+  ],
+  "links": [],
+  "specs": [
+   {
+    "name": "Alpha",
+    "level": "초급",
+    "length_m": 648,
+    "vertical_m": 78,
+    "avg_gradient_pct": 6.9,
+    "area_m2": 32481,
+    "note": "이름-제원 매칭은 페이지 표시 순서 기준"
+   },
+   {
+    "name": "Bravo",
+    "level": "중급",
+    "length_m": 1351,
+    "vertical_m": 194,
+    "avg_gradient_pct": 8.6,
+    "area_m2": 49115,
+    "note": "이름-제원 매칭은 페이지 표시 순서 기준"
+   },
+   {
+    "name": "Charlie",
+    "level": "최상급",
+    "length_m": 374,
+    "vertical_m": 194,
+    "avg_gradient_pct": 21.1,
+    "area_m2": 13794,
+    "note": "이름-제원 매칭은 페이지 표시 순서 기준"
+   },
+   {
+    "name": "Delta",
+    "level": "상급",
+    "length_m": 634,
+    "vertical_m": 170,
+    "avg_gradient_pct": 16.5,
+    "area_m2": 12990,
+    "note": "이름-제원 매칭은 페이지 표시 순서 기준"
+   },
+   {
+    "name": "Echo",
+    "level": "상급",
+    "length_m": 762,
+    "vertical_m": 194,
+    "avg_gradient_pct": 15.9,
+    "area_m2": 43110,
+    "note": "이름-제원 매칭은 페이지 표시 순서 기준"
+   },
+   {
+    "name": "Foxtrot",
+    "level": "최상급",
+    "length_m": 826,
+    "vertical_m": 194,
+    "avg_gradient_pct": 14.4,
+    "area_m2": 26158,
+    "note": "이름-제원 매칭은 페이지 표시 순서 기준"
+   }
+  ],
+  "features": [
+   {
+    "k": "slope",
+    "n": "Alpha",
+    "x": 0.472,
+    "y": 0.447,
+    "i": 0,
+    "src": "site"
+   },
+   {
+    "k": "slope",
+    "n": "Bravo",
+    "x": 0.453,
+    "y": 0.196,
+    "i": 0,
+    "src": "site"
+   },
+   {
+    "k": "slope",
+    "n": "Charlie",
+    "x": 0.333,
+    "y": 0.361,
+    "i": 0,
+    "src": "site"
+   },
+   {
+    "k": "slope",
+    "n": "Delta",
+    "x": 0.256,
+    "y": 0.484,
+    "i": 0,
+    "src": "site"
+   },
+   {
+    "k": "slope",
+    "n": "Echo",
+    "x": 0.196,
+    "y": 0.465,
+    "i": 0,
+    "src": "site"
+   },
+   {
+    "k": "slope",
+    "n": "Foxtrot",
+    "x": 0.114,
+    "y": 0.543,
+    "i": 0,
+    "src": "site"
+   },
+   {
+    "k": "lift",
+    "n": "리프트 하부 승강장 A (이름 미표기)",
+    "x": 0.1738,
+    "y": 0.8183,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "리프트 하부 승강장 B (이름 미표기)",
+    "x": 0.2697,
+    "y": 0.8355,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "리프트 하부 승강장 C (이름 미표기)",
+    "x": 0.3266,
+    "y": 0.882,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "리프트 상부 승강장 (이름 미표기)",
+    "x": 0.2569,
+    "y": 0.2281,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "리프트 상부 승강장 (이름 미표기)",
+    "x": 0.2787,
+    "y": 0.2281,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "리프트 상부 승강장 (이름 미표기)",
+    "x": 0.5169,
+    "y": 0.3647,
+    "i": 0,
+    "src": "manual"
+   }
+  ],
+  "note": ""
+ },
+ "phoenix": {
+  "page": "https://phoenixhnr.co.kr/static/pyeongchang/snowpark/slope-lift",
+  "images": [
+   {
+    "url": "https://phoenixhnr.co.kr/images/ko/snowpark/bg-slope-map.jpg",
+    "label": "슬로프 맵",
+    "width": 1200,
+    "height": 650,
+    "hashed": false,
+    "hotlink": true,
+    "local": "offmaps/phoenix-0.jpg",
+    "overlays": [
+     {
+      "url": "https://phoenixhnr.co.kr/images/ko/snowpark/slope-beginning.png"
+     },
+     {
+      "url": "https://phoenixhnr.co.kr/images/ko/snowpark/slope-intermediate.png"
+     },
+     {
+      "url": "https://phoenixhnr.co.kr/images/ko/snowpark/upper-Intermediate.png"
+     },
+     {
+      "url": "https://phoenixhnr.co.kr/images/ko/snowpark/slope-expert.png"
+     },
+     {
+      "url": "https://phoenixhnr.co.kr/images/ko/snowpark/slope-superlative.png"
+     },
+     {
+      "url": "https://phoenixhnr.co.kr/images/ko/snowpark/slope-park.png"
+     }
+    ],
+    "overlay_note": "경로·이름: 공식 사이트 난이도별 슬로프 이미지(초급~최상급·파크)를 바탕 지도에 겹쳐 그림"
+   }
+  ],
+  "links": [],
+  "specs": [
+   {
+    "name": "스패로우",
+    "level": "초급",
+    "length_m": 978.0,
+    "vertical_m": 120.0,
+    "avg_gradient_deg": 6.983,
+    "max_gradient_deg": 11.5,
+    "note": "Sparrow"
+   },
+   {
+    "name": "펭귄",
+    "level": "초급",
+    "length_m": 665.0,
+    "vertical_m": 94.0,
+    "avg_gradient_deg": 8.333,
+    "max_gradient_deg": 13.5,
+    "note": "Penguin"
+   },
+   {
+    "name": "도도(강습전용)",
+    "level": "초급",
+    "length_m": 350.0,
+    "vertical_m": 41.0,
+    "avg_gradient_deg": 6.683,
+    "note": "Dodo"
+   },
+   {
+    "name": "키위",
+    "level": "중급",
+    "length_m": 550.0,
+    "vertical_m": 127.5,
+    "avg_gradient_deg": 13.0,
+    "note": "Kiwi"
+   },
+   {
+    "name": "파노라마",
+    "level": "중급",
+    "length_m": 1450.0,
+    "vertical_m": 390.0,
+    "avg_gradient_deg": 9.967,
+    "max_gradient_deg": 14.0,
+    "note": "Panorama"
+   },
+   {
+    "name": "호크",
+    "level": "중급",
+    "length_m": 643.0,
+    "vertical_m": 128.35,
+    "avg_gradient_deg": 11.283,
+    "note": "Hawk"
+   },
+   {
+    "name": "밸리",
+    "level": "중상급",
+    "length_m": 1110.0,
+    "vertical_m": 294.0,
+    "avg_gradient_deg": 15.4,
+    "max_gradient_deg": 25.0,
+    "note": "Valley"
+   },
+   {
+    "name": "듀크",
+    "level": "중상급",
+    "length_m": 818.0,
+    "vertical_m": 216.0,
+    "avg_gradient_deg": 13.75,
+    "note": "Duke"
+   },
+   {
+    "name": "슬로프스타일(SS/SBS)",
+    "level": "중상급",
+    "length_m": 602.0,
+    "vertical_m": 160.6,
+    "avg_gradient_deg": 14.933,
+    "note": "Slopestyle"
+   },
+   {
+    "name": "챔피온",
+    "level": "상급",
+    "length_m": 960.0,
+    "vertical_m": 277.0,
+    "avg_gradient_deg": 16.083,
+    "note": "Champion"
+   },
+   {
+    "name": "환타지",
+    "level": "상급",
+    "length_m": 503.0,
+    "vertical_m": 89.5,
+    "avg_gradient_deg": 10.083,
+    "note": "Fantasy"
+   },
+   {
+    "name": "디지",
+    "level": "최상급",
+    "length_m": 866.0,
+    "vertical_m": 238.7,
+    "avg_gradient_deg": 15.4,
+    "max_gradient_deg": 36.0,
+    "note": "Dizzy"
+   },
+   {
+    "name": "모글(MO)",
+    "level": "최상급",
+    "length_m": 319.0,
+    "vertical_m": 109.85,
+    "avg_gradient_deg": 19.0,
+    "note": "Moguls"
+   },
+   {
+    "name": "파라다이스",
+    "level": "최상급",
+    "length_m": 912.0,
+    "vertical_m": 255.5,
+    "avg_gradient_deg": 15.65,
+    "max_gradient_deg": 28.2,
+    "note": "Paradise"
+   },
+   {
+    "name": "익스트림 파크(킥커 존)",
+    "level": "파크",
+    "length_m": 765.0,
+    "vertical_m": 126.0,
+    "avg_gradient_deg": 9.35,
+    "note": "ExtremePark(KickerZone)"
+   },
+   {
+    "name": "익스트림 파크(파크 존)",
+    "level": "파크",
+    "length_m": 765.0,
+    "vertical_m": 126.0,
+    "avg_gradient_deg": 9.35,
+    "note": "ExtremePark(ParkZone)"
+   },
+   {
+    "name": "하프파이프(HP)",
+    "level": "파크",
+    "length_m": 168.0,
+    "vertical_m": 50.56,
+    "avg_gradient_deg": 16.733,
+    "note": "Halfpipe"
+   }
+  ],
+  "features": [
+   {
+    "k": "slope",
+    "n": "듀크",
+    "x": 0.1111,
+    "y": 0.4073,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "키위",
+    "x": 0.244,
+    "y": 0.389,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "슬로프스타일",
+    "x": 0.2163,
+    "y": 0.4769,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "밸리",
+    "x": 0.3869,
+    "y": 0.259,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "챔피온",
+    "x": 0.5615,
+    "y": 0.215,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "파라다이스",
+    "x": 0.6647,
+    "y": 0.2773,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "디지",
+    "x": 0.5109,
+    "y": 0.3231,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "환타지",
+    "x": 0.5675,
+    "y": 0.3945,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "호크",
+    "x": 0.5605,
+    "y": 0.4916,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "파노라마",
+    "x": 0.7817,
+    "y": 0.1692,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "스패로우",
+    "x": 0.7768,
+    "y": 0.519,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "모글",
+    "x": 0.3472,
+    "y": 0.5905,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "펭귄",
+    "x": 0.4931,
+    "y": 0.6234,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "익스트림 파크",
+    "x": 0.7143,
+    "y": 0.6729,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "도도(강습전용)",
+    "x": 0.2817,
+    "y": 0.7022,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "곤돌라 탑승장",
+    "x": 0.5506,
+    "y": 0.9311,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "하프파이프",
+    "x": 0.6417,
+    "y": 0.6462,
+    "i": 0,
+    "src": "manual"
+   }
+  ],
+  "note": ""
+ },
+ "high1": {
+  "page": "https://www.high1.com/ski/slopeView.do?key=748&mode=p",
+  "images": [
+   {
+    "url": "https://www.high1.com/site/ski/images/contents/ski_map.jpg",
+    "label": "슬로프 맵",
+    "hashed": false,
+    "hotlink": true,
+    "local": "offmaps/high1-0.jpg",
+    "width": 1290,
+    "height": 873,
+    "overlays": [
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_z1.png",
+      "color": "#1FA34A"
+     },
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_z2.png",
+      "color": "#1FA34A"
+     },
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_z3.png",
+      "color": "#1FA34A"
+     },
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_z3_1.png",
+      "color": "#1FA34A"
+     },
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_at3.png",
+      "color": "#1FA34A"
+     },
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_at3_1.png",
+      "color": "#1FA34A"
+     },
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_h1.png",
+      "color": "#1E6FD9"
+     },
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_at2.png",
+      "color": "#1E6FD9"
+     },
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_h2.png",
+      "color": "#F07C1B"
+     },
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_v1.png",
+      "color": "#1E1E1E"
+     },
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_v2.png",
+      "color": "#1E1E1E"
+     },
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_h3.png",
+      "color": "#1E1E1E"
+     },
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_ap1.png",
+      "color": "#1E1E1E"
+     },
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_ap2.png",
+      "color": "#1E1E1E"
+     },
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_ap3.png",
+      "color": "#1E1E1E"
+     },
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_ap4.png",
+      "color": "#1E1E1E"
+     },
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_ap6.png",
+      "color": "#1E1E1E"
+     },
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_v3.png",
+      "color": "#1E1E1E"
+     },
+     {
+      "url": "https://www.high1.com/site/ski/images/contents/line_ap5.png",
+      "color": "#1E1E1E"
+     }
+    ],
+    "overlay_note": "경로: 공식 사이트 슬로프별 경로 이미지(19면)를 겹쳐 그림 · 선 색 = 난이도(초록 초급 · 파랑 중급 · 주황 중상급 · 검정 상급·최상급)",
+    "line_key": "선 색 = 난이도"
+   }
+  ],
+  "links": [],
+  "specs": [
+   {
+    "name": "제우스 Ⅰ",
+    "level": "초급",
+    "length_m": 2328.0,
+    "vertical_m": 370.0,
+    "width_m": 41.3,
+    "avg_gradient_deg": 9.48,
+    "max_gradient_deg": 13.6
+   },
+   {
+    "name": "제우스 Ⅱ",
+    "level": "초급",
+    "length_m": 2198.0,
+    "vertical_m": 95.61,
+    "width_m": 19.9,
+    "avg_gradient_deg": 7.49,
+    "max_gradient_deg": 13.5
+   },
+   {
+    "name": "제우스 Ⅲ",
+    "level": "초급",
+    "length_m": 1835.0,
+    "vertical_m": 273.0,
+    "width_m": 71.2,
+    "avg_gradient_deg": 8.73,
+    "max_gradient_deg": 13.8
+   },
+   {
+    "name": "제우스 Ⅲ-1",
+    "level": "초급",
+    "length_m": 1023.0,
+    "vertical_m": 121.0,
+    "width_m": 71.2,
+    "avg_gradient_deg": 6.8,
+    "max_gradient_deg": 10.8
+   },
+   {
+    "name": "빅토리아 Ⅰ",
+    "level": "상급",
+    "length_m": 1439.0,
+    "vertical_m": 379.0,
+    "width_m": 49.1,
+    "avg_gradient_deg": 15.58,
+    "max_gradient_deg": 27.7
+   },
+   {
+    "name": "빅토리아 Ⅱ",
+    "level": "상급",
+    "length_m": 1382.0,
+    "vertical_m": 269.0,
+    "width_m": 36.1,
+    "avg_gradient_deg": 18.72,
+    "max_gradient_deg": 25.8
+   },
+   {
+    "name": "빅토리아 Ⅲ",
+    "level": "최상급",
+    "length_m": 1311.0,
+    "vertical_m": 376.0,
+    "width_m": 34.1,
+    "avg_gradient_deg": 17.01,
+    "max_gradient_deg": 35.4
+   },
+   {
+    "name": "헤라 Ⅰ",
+    "level": "중급",
+    "length_m": 1508.0,
+    "vertical_m": 197.03,
+    "width_m": 39.4,
+    "avg_gradient_deg": 14.86,
+    "max_gradient_deg": 21.8
+   },
+   {
+    "name": "헤라 Ⅱ",
+    "level": "중상급",
+    "length_m": 1301.0,
+    "vertical_m": 294.73,
+    "width_m": 38.8,
+    "avg_gradient_deg": 17.4,
+    "max_gradient_deg": 24.2
+   },
+   {
+    "name": "헤라 Ⅲ",
+    "level": "상급",
+    "length_m": 1278.0,
+    "vertical_m": 262.12,
+    "width_m": 36.6,
+    "avg_gradient_deg": 19.75,
+    "max_gradient_deg": 25.8
+   },
+   {
+    "name": "아폴로 Ⅰ",
+    "level": "상급",
+    "length_m": 1506.0,
+    "vertical_m": 349.48,
+    "width_m": 35.0,
+    "avg_gradient_deg": 11.35,
+    "max_gradient_deg": 25.4
+   },
+   {
+    "name": "아폴로 Ⅱ",
+    "level": "상급",
+    "length_m": 863.0,
+    "vertical_m": 161.0,
+    "width_m": 33.1,
+    "avg_gradient_deg": 20.32,
+    "max_gradient_deg": 24.2
+   },
+   {
+    "name": "아폴로 Ⅲ",
+    "level": "상급",
+    "length_m": 754.0,
+    "vertical_m": 121.39,
+    "width_m": 33.7,
+    "avg_gradient_deg": 15.85,
+    "max_gradient_deg": 26.3
+   },
+   {
+    "name": "아폴로 Ⅳ",
+    "level": "상급",
+    "length_m": 1569.0,
+    "vertical_m": 409.63,
+    "width_m": 54.7,
+    "avg_gradient_deg": 15.45,
+    "max_gradient_deg": 24.2
+   },
+   {
+    "name": "아폴로 Ⅴ",
+    "level": "최상급",
+    "length_m": 1239.0,
+    "vertical_m": 266.33,
+    "width_m": 40.8,
+    "avg_gradient_deg": 22.13,
+    "max_gradient_deg": 33.0
+   },
+   {
+    "name": "아폴로 Ⅵ",
+    "level": "상급",
+    "length_m": 1543.0,
+    "vertical_m": 193.37,
+    "width_m": 44.3,
+    "avg_gradient_deg": 18.03,
+    "max_gradient_deg": 24.3
+   },
+   {
+    "name": "아테나 Ⅱ",
+    "level": "중급",
+    "length_m": 1666.0,
+    "vertical_m": 312.0,
+    "width_m": 42.0,
+    "avg_gradient_deg": 10.7,
+    "max_gradient_deg": 15.2
+   },
+   {
+    "name": "아테나 Ⅲ",
+    "level": "초급",
+    "length_m": 1862.0,
+    "vertical_m": 228.3,
+    "width_m": 19.2,
+    "avg_gradient_deg": 7.28,
+    "max_gradient_deg": 11.3
+   },
+   {
+    "name": "아테나 Ⅲ-1",
+    "level": "초급",
+    "length_m": 1162.0,
+    "vertical_m": 138.3,
+    "width_m": 19.2,
+    "avg_gradient_deg": 6.8,
+    "max_gradient_deg": 10.0
+   }
+  ],
+  "features": [
+   {
+    "k": "slope",
+    "n": "제우스 Ⅰ",
+    "x": 0.3744,
+    "y": 0.1512,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.3465,
+     0.134
+    ],
+    "bot": [
+     0.4837,
+     0.4674
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "제우스 Ⅱ",
+    "x": 0.4295,
+    "y": 0.1764,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.5186,
+     0.1134
+    ],
+    "bot": [
+     0.4837,
+     0.4674
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "제우스 Ⅲ",
+    "x": 0.5023,
+    "y": 0.6701,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.4744,
+     0.5052
+    ],
+    "bot": [
+     0.4907,
+     0.8179
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "제우스 Ⅲ-1",
+    "x": 0.4992,
+    "y": 0.7663,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.514,
+     0.701
+    ],
+    "bot": [
+     0.4907,
+     0.8179
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "빅토리아 Ⅰ",
+    "x": 0.3705,
+    "y": 0.3849,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.3163,
+     0.2131
+    ],
+    "bot": [
+     0.4698,
+     0.4845
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "빅토리아 Ⅱ",
+    "x": 0.4,
+    "y": 0.3402,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.3163,
+     0.2131
+    ],
+    "bot": [
+     0.486,
+     0.457
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "빅토리아 Ⅲ",
+    "x": 0.4264,
+    "y": 0.3196,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.3302,
+     0.2131
+    ],
+    "bot": [
+     0.4837,
+     0.4536
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "헤라 Ⅰ",
+    "x": 0.4442,
+    "y": 0.2486,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.507,
+     0.1306
+    ],
+    "bot": [
+     0.4814,
+     0.4536
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "헤라 Ⅱ",
+    "x": 0.4907,
+    "y": 0.291,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.5488,
+     0.134
+    ],
+    "bot": [
+     0.4837,
+     0.4502
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "헤라 Ⅲ",
+    "x": 0.5163,
+    "y": 0.3081,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.5512,
+     0.134
+    ],
+    "bot": [
+     0.4837,
+     0.4536
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "아폴로 Ⅰ",
+    "x": 0.5643,
+    "y": 0.3265,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.5512,
+     0.1375
+    ],
+    "bot": [
+     0.4953,
+     0.4674
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "아폴로 Ⅱ",
+    "x": 0.586,
+    "y": 0.354,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.6093,
+     0.3402
+    ],
+    "bot": [
+     0.5,
+     0.4605
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "아폴로 Ⅲ",
+    "x": 0.5581,
+    "y": 0.4215,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.6349,
+     0.3608
+    ],
+    "bot": [
+     0.4884,
+     0.4639
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "아폴로 Ⅳ",
+    "x": 0.5643,
+    "y": 0.5888,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.6372,
+     0.3643
+    ],
+    "bot": [
+     0.493,
+     0.8076
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "아폴로 Ⅴ",
+    "x": 0.5938,
+    "y": 0.5693,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.6535,
+     0.3746
+    ],
+    "bot": [
+     0.4907,
+     0.8076
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "아폴로 Ⅵ",
+    "x": 0.614,
+    "y": 0.5979,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.6605,
+     0.3986
+    ],
+    "bot": [
+     0.493,
+     0.811
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "아테나 Ⅰ",
+    "x": 0.586,
+    "y": 0.2302,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.5488,
+     0.1271
+    ],
+    "bot": [
+     0.6395,
+     0.2955
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "아테나 Ⅱ",
+    "x": 0.6907,
+    "y": 0.5395,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.6535,
+     0.3814
+    ],
+    "bot": [
+     0.7233,
+     0.6701
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "아테나 Ⅲ",
+    "x": 0.586,
+    "y": 0.7869,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.7186,
+     0.6701
+    ],
+    "bot": [
+     0.5302,
+     0.8316
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "아테나 Ⅲ-1",
+    "x": 0.645,
+    "y": 0.7251,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.7186,
+     0.6701
+    ],
+    "bot": [
+     0.5953,
+     0.7801
+    ]
+   },
+   {
+    "k": "slope",
+    "n": "스노우월드",
+    "x": 0.6186,
+    "y": 0.2749,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.5977,
+     0.2577
+    ],
+    "bot": [
+     0.6372,
+     0.2921
+    ]
+   },
+   {
+    "k": "lift",
+    "n": "마운틴 케이블카",
+    "x": 0.6519,
+    "y": 0.3803,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.5767,
+     0.1168
+    ],
+    "bot": [
+     0.7163,
+     0.6495
+    ]
+   },
+   {
+    "k": "lift",
+    "n": "밸리 케이블카",
+    "x": 0.638,
+    "y": 0.7652,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.7209,
+     0.7182
+    ],
+    "bot": [
+     0.5512,
+     0.8213
+    ]
+   },
+   {
+    "k": "lift",
+    "n": "팰리스 케이블카",
+    "x": 0.3178,
+    "y": 0.2005,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.5302,
+     0.11
+    ],
+    "bot": [
+     0.1093,
+     0.3299
+    ]
+   },
+   {
+    "k": "lift",
+    "n": "제우스 리프트",
+    "x": 0.4791,
+    "y": 0.6655,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.4744,
+     0.5326
+    ],
+    "bot": [
+     0.4814,
+     0.7973
+    ]
+   },
+   {
+    "k": "lift",
+    "n": "주피터 리프트",
+    "x": 0.5023,
+    "y": 0.7136,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.493,
+     0.646
+    ],
+    "bot": [
+     0.5047,
+     0.7835
+    ]
+   },
+   {
+    "k": "lift",
+    "n": "헤라 리프트",
+    "x": 0.5109,
+    "y": 0.2761,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.5209,
+     0.1306
+    ],
+    "bot": [
+     0.493,
+     0.4158
+    ]
+   },
+   {
+    "k": "lift",
+    "n": "아테나 리프트",
+    "x": 0.6705,
+    "y": 0.5143,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.6372,
+     0.3574
+    ],
+    "bot": [
+     0.7023,
+     0.6632
+    ]
+   },
+   {
+    "k": "lift",
+    "n": "빅토리아 리프트",
+    "x": 0.3969,
+    "y": 0.3299,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.3256,
+     0.2131
+    ],
+    "bot": [
+     0.4628,
+     0.4536
+    ]
+   },
+   {
+    "k": "lift",
+    "n": "아폴로 리프트",
+    "x": 0.5729,
+    "y": 0.5086,
+    "i": 0,
+    "src": "site-overlay",
+    "top": [
+     0.6209,
+     0.3471
+    ],
+    "bot": [
+     0.5209,
+     0.6701
+    ]
+   }
+  ],
+  "note": ""
+ },
+ "welli": {
+  "page": "https://www.wellihillipark.com/snowpark/snowpark/slope-guide",
+  "images": [
+   {
+    "url": "https://www.wellihillipark.com/docs/snowpark/%EC%8A%AC%EB%A1%9C%ED%94%84%EC%95%88%EB%82%B4.pdf",
+    "label": "슬로프 안내 PDF (전체 지도)",
+    "width": 2000,
+    "height": 1460,
+    "hashed": false,
+    "hotlink": true,
+    "local": "offmaps/welli-0.jpg",
+    "local_sm": "offmaps/welli-0-1400.jpg",
+    "sm_width": 1400
+   },
+   {
+    "url": "https://www.wellihillipark.com/_nuxt/img/slope_map01.9e736e6.jpg",
+    "label": "초급 슬로프 맵",
+    "width": 1192,
+    "height": 670,
+    "hashed": true,
+    "hotlink": true,
+    "local": "offmaps/welli-1.jpg"
+   }
+  ],
+  "links": [],
+  "specs": [
+   {
+    "name": "A1 (펀파크)",
+    "level": "최상급",
+    "length_m": 450,
+    "max_gradient_deg": 15.1,
+    "note": "최저 경사 5.2°"
+   },
+   {
+    "name": "A2",
+    "level": "초급",
+    "length_m": 598,
+    "max_gradient_deg": 10.6,
+    "note": "최저 경사 5.7°"
+   },
+   {
+    "name": "A3",
+    "level": "초급",
+    "length_m": 539,
+    "max_gradient_deg": 10.3,
+    "note": "최저 경사 4.8°"
+   },
+   {
+    "name": "B1",
+    "level": "중급",
+    "length_m": 1112,
+    "max_gradient_deg": 16.4,
+    "note": "최저 경사 4.9°"
+   },
+   {
+    "name": "B2",
+    "level": "중급",
+    "length_m": 1038,
+    "max_gradient_deg": 18.5,
+    "note": "최저 경사 4.9°"
+   },
+   {
+    "name": "C1",
+    "level": "최상급",
+    "length_m": 370,
+    "max_gradient_deg": 22.9,
+    "note": "최저 경사 9.4°"
+   },
+   {
+    "name": "C2",
+    "level": "최상급",
+    "length_m": 275,
+    "max_gradient_deg": 28.7,
+    "note": "최저 경사 12.2°"
+   },
+   {
+    "name": "C3",
+    "level": "최상급",
+    "length_m": 504,
+    "max_gradient_deg": 32.1,
+    "note": "최저 경사 5.8°"
+   },
+   {
+    "name": "C4",
+    "level": "상급",
+    "length_m": 827,
+    "max_gradient_deg": 26.6,
+    "note": "최저 경사 5.0°"
+   },
+   {
+    "name": "C5",
+    "level": "상급",
+    "length_m": 661,
+    "max_gradient_deg": 25.2,
+    "note": "최저 경사 6.4°"
+   },
+   {
+    "name": "D1",
+    "level": "초급",
+    "length_m": 620,
+    "max_gradient_deg": 14.0,
+    "note": "최저 경사 6.0°"
+   },
+   {
+    "name": "D2",
+    "level": "최상급",
+    "length_m": 150,
+    "max_gradient_deg": 25.8,
+    "note": "최저 경사 4.9°"
+   },
+   {
+    "name": "D3",
+    "level": "상급",
+    "length_m": 348.9,
+    "max_gradient_deg": 27.6,
+    "note": "최저 경사 4.2°"
+   },
+   {
+    "name": "D+",
+    "level": "초급",
+    "length_m": 1000,
+    "max_gradient_deg": 14.1,
+    "note": "최저 경사 6.2°"
+   },
+   {
+    "name": "E1",
+    "level": "최상급",
+    "length_m": 625,
+    "max_gradient_deg": 32.0,
+    "note": "최저 경사 8.3°"
+   },
+   {
+    "name": "E2",
+    "level": "상급",
+    "length_m": 650,
+    "max_gradient_deg": 25.0,
+    "note": "최저 경사 5.3°"
+   },
+   {
+    "name": "E3",
+    "level": "최상급",
+    "length_m": 321,
+    "max_gradient_deg": 27.7,
+    "note": "최저 경사 8.2°"
+   },
+   {
+    "name": "S1",
+    "level": "중급",
+    "length_m": 1786,
+    "max_gradient_deg": 9.9,
+    "note": "최저 경사 3.3°"
+   },
+   {
+    "name": "S2",
+    "level": "초급",
+    "length_m": 814,
+    "max_gradient_deg": 11.7,
+    "note": "최저 경사 3.5°"
+   }
+  ],
+  "features": [
+   {
+    "k": "slope",
+    "n": "A1",
+    "x": 0.1996,
+    "y": 0.478,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "A2",
+    "x": 0.2317,
+    "y": 0.4398,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "A3",
+    "x": 0.2567,
+    "y": 0.4176,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "B1",
+    "x": 0.2812,
+    "y": 0.2944,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "B2",
+    "x": 0.3488,
+    "y": 0.2944,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "C1",
+    "x": 0.415,
+    "y": 0.166,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "C2",
+    "x": 0.3971,
+    "y": 0.2191,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "C3",
+    "x": 0.4113,
+    "y": 0.2944,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "C4",
+    "x": 0.4575,
+    "y": 0.2944,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "C5",
+    "x": 0.5029,
+    "y": 0.2949,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "D1",
+    "x": 0.345,
+    "y": 0.4044,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "D2",
+    "x": 0.3975,
+    "y": 0.4033,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "D3",
+    "x": 0.4104,
+    "y": 0.4666,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "D+",
+    "x": 0.4354,
+    "y": 0.4803,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "E1",
+    "x": 0.5396,
+    "y": 0.2116,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "E2",
+    "x": 0.5896,
+    "y": 0.2949,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "E3",
+    "x": 0.6208,
+    "y": 0.2949,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "S1",
+    "x": 0.6687,
+    "y": 0.2293,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "S2",
+    "x": 0.5925,
+    "y": 0.579,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "알파 리프트",
+    "x": 0.1583,
+    "y": 0.3879,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "뉴알파 리프트",
+    "x": 0.1717,
+    "y": 0.3811,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "브라보 리프트",
+    "x": 0.3229,
+    "y": 0.1786,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "델타 리프트",
+    "x": 0.4254,
+    "y": 0.3508,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "챌린지 리프트",
+    "x": 0.4863,
+    "y": 0.1192,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "에코 리프트",
+    "x": 0.5358,
+    "y": 0.1255,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "패밀리 리프트",
+    "x": 0.5433,
+    "y": 0.3993,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "곤돌라",
+    "x": 0.3521,
+    "y": 0.6252,
+    "i": 0,
+    "src": "manual"
+   }
+  ],
+  "note": ""
+ },
+ "vivaldi": {
+  "page": "https://www.sonohotelsresorts.com/skiboard/guidemap",
+  "images": [
+   {
+    "url": "https://www.sonohotelsresorts.com/api/hms/user/management/file/image/sq3aIJPhlTRqt1w_C709Ww==/1",
+    "label": "스키장 조감도",
+    "width": 1920,
+    "height": 1819,
+    "hashed": false,
+    "hotlink": true,
+    "local": "offmaps/vivaldi-0.jpg",
+    "local_sm": "offmaps/vivaldi-0-1400.jpg",
+    "sm_width": 1400
+   }
+  ],
+  "links": [],
+  "specs": [
+   {
+    "name": "발라드",
+    "level": "초급",
+    "length_m": 508,
+    "width_m": 80,
+    "avg_gradient_deg": 8
+   },
+   {
+    "name": "레게",
+    "level": "중상급",
+    "length_m": 570,
+    "width_m": 37,
+    "avg_gradient_deg": 14
+   },
+   {
+    "name": "클래식",
+    "level": "중상급",
+    "length_m": 450,
+    "width_m": 35,
+    "avg_gradient_deg": 12
+   },
+   {
+    "name": "펑키",
+    "level": "중상급",
+    "length_m": 575,
+    "width_m": 30,
+    "avg_gradient_deg": 16
+   },
+   {
+    "name": "테크노Ⅰ",
+    "level": "중상급",
+    "length_m": 480,
+    "width_m": 50,
+    "avg_gradient_deg": 11
+   },
+   {
+    "name": "테크노Ⅱ",
+    "level": "상급",
+    "length_m": 680,
+    "width_m": 45,
+    "avg_gradient_deg": 17
+   },
+   {
+    "name": "힙합Ⅰ",
+    "level": "중상급",
+    "length_m": 240,
+    "width_m": 40,
+    "avg_gradient_deg": 11
+   },
+   {
+    "name": "힙합Ⅱ",
+    "level": "중상급",
+    "length_m": 620,
+    "width_m": 85,
+    "avg_gradient_deg": 15
+   },
+   {
+    "name": "블루스",
+    "level": "초심",
+    "length_m": 365,
+    "width_m": 60,
+    "avg_gradient_deg": 4
+   },
+   {
+    "name": "재즈",
+    "level": "중급",
+    "length_m": 900,
+    "width_m": 75,
+    "avg_gradient_deg": 12
+   },
+   {
+    "name": "락",
+    "level": "최상급",
+    "length_m": 610,
+    "width_m": 30,
+    "avg_gradient_deg": 21,
+    "note": "미운영(24/25시즌~)"
+   }
+  ],
+  "features": [
+   {
+    "k": "slope",
+    "n": "재즈",
+    "x": 0.6533,
+    "y": 0.3488,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "발라드",
+    "x": 0.4937,
+    "y": 0.3859,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "블루스",
+    "x": 0.2299,
+    "y": 0.4576,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "테크노Ⅱ",
+    "x": 0.3907,
+    "y": 0.4536,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "레게",
+    "x": 0.7688,
+    "y": 0.5066,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "펑키",
+    "x": 0.5138,
+    "y": 0.5676,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "락",
+    "x": 0.6922,
+    "y": 0.6141,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "BMW레이싱 코스",
+    "x": 0.3405,
+    "y": 0.6233,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "클래식",
+    "x": 0.7952,
+    "y": 0.6857,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "힙합",
+    "x": 0.441,
+    "y": 0.7149,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "테크노Ⅰ",
+    "x": 0.6156,
+    "y": 0.7851,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "곤돌라 탑승장",
+    "x": 0.348,
+    "y": 0.2719,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "곤돌라 상부 (스노위하우스)",
+    "x": 0.8618,
+    "y": 0.3607,
+    "i": 0,
+    "src": "manual"
+   }
+  ],
+  "note": "제원: /skiboard/aboutus > 슬로프 안내"
+ },
+ "elysian": {
+  "page": "https://www.elysian.co.kr/about-gangchon/ski",
+  "images": [
+   {
+    "url": "https://www.elysian.co.kr/assets/slopemap11-179c2ac6.webp",
+    "label": "슬로프 맵",
+    "width": 2000,
+    "height": 1363,
+    "hashed": true,
+    "hotlink": true,
+    "local": "offmaps/elysian-0.jpg",
+    "local_sm": "offmaps/elysian-0-1400.jpg",
+    "sm_width": 1400
+   }
+  ],
+  "links": [],
+  "specs": [
+   {
+    "name": "팬더",
+    "level": "초급",
+    "length_m": 255,
+    "vertical_m": 21,
+    "avg_gradient_pct": 7.9,
+    "avg_gradient_deg": 4.5,
+    "lifts": [
+     "A1"
+    ]
+   },
+   {
+    "name": "래빗",
+    "level": "초급",
+    "length_m": 342,
+    "vertical_m": 34,
+    "avg_gradient_pct": 10.0,
+    "avg_gradient_deg": 5.7,
+    "lifts": [
+     "A"
+    ]
+   },
+   {
+    "name": "드래곤/래빗",
+    "level": "초급"
+   },
+   {
+    "name": "호스/제브라",
+    "level": "중급"
+   },
+   {
+    "name": "호스/페가수스",
+    "level": "중급"
+   },
+   {
+    "name": "디어",
+    "level": "중급",
+    "length_m": 768,
+    "vertical_m": 172,
+    "avg_gradient_pct": 22.1,
+    "avg_gradient_deg": 12.4,
+    "lifts": [
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   {
+    "name": "퓨마",
+    "level": "중급",
+    "length_m": 570,
+    "vertical_m": 94,
+    "avg_gradient_pct": 15.9,
+    "avg_gradient_deg": 9.0,
+    "lifts": [
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   {
+    "name": "레퍼드",
+    "level": "최상급",
+    "length_m": 463,
+    "vertical_m": 111,
+    "avg_gradient_pct": 52,
+    "avg_gradient_deg": 27,
+    "lifts": [
+     "C",
+     "D",
+     "E"
+    ]
+   }
+  ],
+  "features": [
+   {
+    "k": "slope",
+    "n": "드래곤",
+    "x": 0.2098,
+    "y": 0.2095,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "퓨마",
+    "x": 0.4937,
+    "y": 0.2255,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "호스",
+    "x": 0.3843,
+    "y": 0.3342,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "디어",
+    "x": 0.4991,
+    "y": 0.4363,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "재규어",
+    "x": 0.802,
+    "y": 0.3753,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "래퍼드",
+    "x": 0.689,
+    "y": 0.4748,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "래빗",
+    "x": 0.2532,
+    "y": 0.5305,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "페가수스",
+    "x": 0.5714,
+    "y": 0.565,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "제브라",
+    "x": 0.4485,
+    "y": 0.6154,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "팬더",
+    "x": 0.3861,
+    "y": 0.7241,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "눈썰매장",
+    "x": 0.9014,
+    "y": 0.6737,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "A 리프트",
+    "x": 0.1817,
+    "y": 0.6545,
+    "i": 0,
+    "src": "manual",
+    "top": [
+     0.1835,
+     0.4642
+    ],
+    "bot": [
+     0.1799,
+     0.8448
+    ]
+   },
+   {
+    "k": "lift",
+    "n": "B 리프트",
+    "x": 0.2609,
+    "y": 0.5358,
+    "i": 0,
+    "src": "manual",
+    "top": [
+     0.3029,
+     0.2268
+    ],
+    "bot": [
+     0.2188,
+     0.8448
+    ]
+   },
+   {
+    "k": "lift",
+    "n": "C 리프트",
+    "x": 0.5438,
+    "y": 0.4801,
+    "i": 0,
+    "src": "manual",
+    "top": [
+     0.3463,
+     0.2268
+    ],
+    "bot": [
+     0.7414,
+     0.7334
+    ]
+   },
+   {
+    "k": "lift",
+    "n": "D 리프트",
+    "x": 0.5895,
+    "y": 0.4722,
+    "i": 0,
+    "src": "manual",
+    "top": [
+     0.4005,
+     0.2268
+    ],
+    "bot": [
+     0.7785,
+     0.7175
+    ]
+   },
+   {
+    "k": "lift",
+    "n": "E 리프트",
+    "x": 0.6922,
+    "y": 0.5272,
+    "i": 0,
+    "src": "manual",
+    "top": [
+     0.5606,
+     0.3263
+    ],
+    "bot": [
+     0.8237,
+     0.7281
+    ]
+   },
+   {
+    "k": "lift",
+    "n": "A1 리프트",
+    "x": 0.4038,
+    "y": 0.7527,
+    "i": 0,
+    "src": "manual",
+    "top": [
+     0.5118,
+     0.6976
+    ],
+    "bot": [
+     0.2957,
+     0.8077
+    ]
+   },
+   {
+    "k": "lift",
+    "n": "썬키드 무빙워크 (챌린지하우스)",
+    "x": 0.1103,
+    "y": 0.7825,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "썬키드 무빙워크 (스키하우스)",
+    "x": 0.5714,
+    "y": 0.7997,
+    "i": 0,
+    "src": "manual"
+   }
+  ],
+  "note": "제원: 공식 사이트 리프트 현황 표(슬로프명·표고차·길이·평균경사도, 2026-12-21 확인). 묶음 이름(드래곤/래빗·호스/제브라·호스/페가수스)은 표에 따로 없어 비움"
+ },
+ "oakvalley": {
+  "page": "https://www.oakvalley.co.kr/ski/introduction/slope",
+  "images": [
+   {
+    "url": "https://oakvalley.co.kr/assets/ski_rest_map_2026-4bf23121.png",
+    "label": "슬로프/리프트 지도",
+    "width": 2000,
+    "height": 1421,
+    "hashed": true,
+    "hotlink": false,
+    "local": "offmaps/oakvalley-0.jpg",
+    "local_sm": "offmaps/oakvalley-0-1400.jpg",
+    "sm_width": 1400
+   }
+  ],
+  "links": [],
+  "specs": [
+   {
+    "name": "I",
+    "level": "초급",
+    "length_m": 550,
+    "width_m": 45,
+    "avg_gradient_pct": 9,
+    "area_m2": 43320,
+    "lifts": [
+     "플라워"
+    ],
+    "note": "폭 최대 120m"
+   },
+   {
+    "name": "F",
+    "level": "중급",
+    "length_m": 448,
+    "width_m": 40,
+    "avg_gradient_pct": 24,
+    "area_m2": 15769,
+    "lifts": [
+     "버드"
+    ],
+    "note": "폭 32~50m"
+   },
+   {
+    "name": "G",
+    "level": "중급",
+    "length_m": 725,
+    "width_m": 45,
+    "avg_gradient_pct": 20,
+    "area_m2": 25550,
+    "lifts": [
+     "버드"
+    ],
+    "note": "폭 40~45m (평균경사 20% — 공식 페이지 제원표, 2026-12-21 확인)"
+   },
+   {
+    "name": "D",
+    "level": "게이트 전용",
+    "length_m": 230,
+    "width_m": 42,
+    "avg_gradient_pct": 21,
+    "area_m2": 9693,
+    "lifts": [
+     "버드"
+    ],
+    "note": "폭 16~52m, 평균경사 11.8°"
+   }
+  ],
+  "features": [
+   {
+    "k": "slope",
+    "n": "D",
+    "x": 0.3063,
+    "y": 0.2825,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "F",
+    "x": 0.3874,
+    "y": 0.2613,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "G",
+    "x": 0.6786,
+    "y": 0.2666,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "I-1 (퍼니런 파크)",
+    "x": 0.2121,
+    "y": 0.5345,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "I",
+    "x": 0.3223,
+    "y": 0.6605,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "버드 리프트 (추정)",
+    "x": 0.6032,
+    "y": 0.4157,
+    "i": 0,
+    "src": "manual",
+    "top": [
+     0.5561,
+     0.179
+    ],
+    "bot": [
+     0.6503,
+     0.6525
+    ]
+   }
+  ],
+  "note": "오픈 현황 API: https://api.oakvalley.co.kr/api/v1/skis/slopes"
+ },
+ "konjiam": {
+  "page": "https://m.konjiamresort.co.kr/ski/skiLift.dev",
+  "images": [
+   {
+    "url": "https://m.konjiamresort.co.kr/common/images/ski/img-slope3.jpg",
+    "label": "슬로프 맵",
+    "width": 2000,
+    "height": 1905,
+    "hashed": false,
+    "hotlink": true,
+    "local": "offmaps/konjiam-0.jpg",
+    "local_sm": "offmaps/konjiam-0-1400.jpg",
+    "sm_width": 1400
+   }
+  ],
+  "links": [],
+  "specs": [
+   {
+    "name": "그램 (구 하늬)",
+    "level": "초급",
+    "length_m": 497,
+    "avg_gradient_deg": 7.0,
+    "avg_gradient_pct": 12.3
+   },
+   {
+    "name": "익시오 (구 휘슬)",
+    "level": "초/중급",
+    "length_m": 757,
+    "avg_gradient_deg": 10.4,
+    "avg_gradient_pct": 18.3
+   },
+   {
+    "name": "씽큐1 (구 제타)",
+    "level": "상급",
+    "length_m": 548,
+    "avg_gradient_deg": 17.3,
+    "avg_gradient_pct": 31.2
+   },
+   {
+    "name": "씽큐2 (구 제타)",
+    "level": "중급",
+    "length_m": 828,
+    "avg_gradient_deg": 13.6,
+    "avg_gradient_pct": 24.2
+   },
+   {
+    "name": "홈봇 1/2 (구 윈디)",
+    "level": "중/상급",
+    "length_m": 380,
+    "avg_gradient_deg": 14.2,
+    "avg_gradient_pct": 25.3
+   },
+   {
+    "name": "홈봇 3 (구 윈디)",
+    "level": "초/중급",
+    "length_m": 1049,
+    "avg_gradient_deg": 12.9,
+    "avg_gradient_pct": 22.5
+   },
+   {
+    "name": "홈봇 4 (구 윈디)",
+    "level": "중급",
+    "length_m": 462,
+    "avg_gradient_deg": 14.2,
+    "avg_gradient_pct": 25.3
+   },
+   {
+    "name": "CNP 1 (구 게일)",
+    "level": "초/중급",
+    "length_m": 204,
+    "avg_gradient_deg": 10.9,
+    "avg_gradient_pct": 11.3
+   },
+   {
+    "name": "CNP 2 (구 게일)",
+    "level": "상급",
+    "length_m": 1087,
+    "avg_gradient_deg": 14.0,
+    "avg_gradient_pct": 25.0
+   }
+  ],
+  "features": [
+   {
+    "k": "slope",
+    "n": "파노라마",
+    "x": 0.1132,
+    "y": 0.0465,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "홈봇1",
+    "x": 0.1934,
+    "y": 0.1218,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "씽큐1",
+    "x": 0.2962,
+    "y": 0.1218,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "씽큐2",
+    "x": 0.4245,
+    "y": 0.098,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "CNP1",
+    "x": 0.0972,
+    "y": 0.1634,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "홈봇2",
+    "x": 0.3283,
+    "y": 0.1941,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "홈봇4 (브릿지)",
+    "x": 0.2245,
+    "y": 0.3327,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "홈봇3",
+    "x": 0.3349,
+    "y": 0.3297,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "CNP2",
+    "x": 0.184,
+    "y": 0.4059,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "익시오",
+    "x": 0.483,
+    "y": 0.4129,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "그램",
+    "x": 0.8132,
+    "y": 0.6228,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "씽큐 리프트 (구 제타)",
+    "x": 0.4208,
+    "y": 0.3099,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "CNP 리프트 (구 게일)",
+    "x": 0.2415,
+    "y": 0.6941,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "홈봇 리프트 (구 윈디)",
+    "x": 0.3736,
+    "y": 0.6941,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "익시오 리프트 (구 휘슬)",
+    "x": 0.4236,
+    "y": 0.7406,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "그램 리프트 (구 하늬)",
+    "x": 0.5557,
+    "y": 0.7535,
+    "i": 0,
+    "src": "manual"
+   }
+  ],
+  "note": "지도 이미지의 슬로프 이름과 제원 표의 이름이 일부 다름(사이트 표기 그대로)"
+ },
+ "jisan": {
+  "page": "https://www.jisanresort.co.kr/w/ski/slopes/map.asp",
+  "images": [
+   {
+    "url": "https://www.jisanresort.co.kr/w/asset/images/sub/ski/slopes_map.jpg",
+    "label": "슬로프 맵",
+    "width": 1200,
+    "height": 669,
+    "hashed": false,
+    "hotlink": true,
+    "local": "offmaps/jisan-0.jpg"
+   }
+  ],
+  "links": [],
+  "specs": [
+   {
+    "name": "1-1",
+    "level": "초급",
+    "length_m": 300,
+    "vertical_m": 42,
+    "avg_gradient_deg": 5
+   },
+   {
+    "name": "1",
+    "level": "초급",
+    "length_m": 300,
+    "vertical_m": 44,
+    "avg_gradient_deg": 7
+   },
+   {
+    "name": "2",
+    "level": "중급",
+    "length_m": 700,
+    "vertical_m": 145,
+    "avg_gradient_deg": 9
+   },
+   {
+    "name": "3",
+    "level": "중급, 상급",
+    "length_m": 720,
+    "vertical_m": 145,
+    "avg_gradient_deg": 9
+   },
+   {
+    "name": "5",
+    "level": "상급, 최상급",
+    "length_m": 870,
+    "vertical_m": 209,
+    "avg_gradient_deg": 21
+   },
+   {
+    "name": "6",
+    "level": "최상급",
+    "length_m": 900,
+    "vertical_m": 209,
+    "avg_gradient_deg": 24
+   },
+   {
+    "name": "7",
+    "level": "중상급",
+    "length_m": 1200,
+    "vertical_m": 177,
+    "avg_gradient_deg": 13
+   }
+  ],
+  "features": [
+   {
+    "k": "slope",
+    "n": "1-1",
+    "x": 0.1384,
+    "y": 0.6459,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "1",
+    "x": 0.2009,
+    "y": 0.5765,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "썬키드(어린이)",
+    "x": 0.1443,
+    "y": 0.5783,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "2",
+    "x": 0.2872,
+    "y": 0.5516,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "3",
+    "x": 0.3547,
+    "y": 0.5,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "5",
+    "x": 0.4678,
+    "y": 0.4448,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "6",
+    "x": 0.5521,
+    "y": 0.4377,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "7",
+    "x": 0.7644,
+    "y": 0.363,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "강습전용",
+    "x": 0.1116,
+    "y": 0.6779,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "레몬",
+    "x": 0.1047,
+    "y": 0.4662,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "오렌지",
+    "x": 0.1652,
+    "y": 0.3843,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "뉴오렌지",
+    "x": 0.1741,
+    "y": 0.2171,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "블루",
+    "x": 0.4271,
+    "y": 0.1299,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "실버",
+    "x": 0.5382,
+    "y": 0.1797,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "뉴 오렌지",
+    "x": 0.189,
+    "y": 0.35,
+    "i": 0,
+    "src": "manual"
+   }
+  ],
+  "note": "오픈 현황: /w/ski/slopes/info.asp"
+ },
+ "muju": {
+  "page": "https://www.mdysresort.com/ski/slope.asp",
+  "images": [
+   {
+    "url": "https://www.mdysresort.com/images/contents/ski/map.jpg",
+    "label": "슬로프 맵",
+    "hashed": false,
+    "hotlink": true,
+    "local": "offmaps/muju-0.jpg",
+    "width": 2000,
+    "height": 1338,
+    "local_sm": "offmaps/muju-0-1400.jpg",
+    "sm_width": 1400
+   }
+  ],
+  "links": [],
+  "specs": [
+   {
+    "name": "서역기행",
+    "level": "초급",
+    "length_m": 3413,
+    "vertical_m": 332,
+    "avg_gradient_pct": 13.7,
+    "max_gradient_pct": 24.1,
+    "area_m2": 70720,
+    "note": "만선 베이스, 최저 경사 4%"
+   },
+   {
+    "name": "이스턴",
+    "level": "초급",
+    "length_m": 374,
+    "vertical_m": 63,
+    "avg_gradient_pct": 17.9,
+    "max_gradient_pct": 27.5,
+    "area_m2": 16870,
+    "note": "만선 베이스, 최저 경사 10%"
+   },
+   {
+    "name": "루키힐",
+    "level": "중급",
+    "length_m": 721,
+    "vertical_m": 150,
+    "avg_gradient_pct": 21.3,
+    "max_gradient_pct": 29,
+    "area_m2": 33040,
+    "note": "만선 베이스, 최저 경사 16%"
+   },
+   {
+    "name": "웨스턴",
+    "level": "중급",
+    "length_m": 305,
+    "vertical_m": 50,
+    "avg_gradient_pct": 16.7,
+    "max_gradient_pct": 25,
+    "area_m2": 4790,
+    "note": "만선 베이스, 최저 경사 10%"
+   },
+   {
+    "name": "터보",
+    "level": "중급",
+    "length_m": 1430,
+    "vertical_m": 265,
+    "avg_gradient_pct": 18.8,
+    "max_gradient_pct": 32,
+    "area_m2": 47910,
+    "note": "만선 베이스, 최저 경사 3.1%"
+   },
+   {
+    "name": "썬다운",
+    "level": "중급",
+    "length_m": 577,
+    "vertical_m": 74,
+    "avg_gradient_pct": 27.6,
+    "max_gradient_pct": 47,
+    "area_m2": 45040,
+    "note": "만선 베이스, 최저 경사 23%"
+   },
+   {
+    "name": "프리웨이",
+    "level": "상급",
+    "length_m": 879,
+    "vertical_m": 199,
+    "avg_gradient_pct": 23.1,
+    "max_gradient_pct": 35,
+    "area_m2": 38032,
+    "note": "만선 베이스, 최저 경사 9.3%"
+   },
+   {
+    "name": "파노라마",
+    "level": "상급",
+    "length_m": 737,
+    "vertical_m": 178,
+    "avg_gradient_pct": 24.7,
+    "max_gradient_pct": 62,
+    "area_m2": 23570,
+    "note": "만선 베이스, 최저 경사 17.2%"
+   },
+   {
+    "name": "레이더스 하단",
+    "level": "상급",
+    "length_m": 473,
+    "vertical_m": 85,
+    "avg_gradient_pct": 30.7,
+    "max_gradient_pct": 36.2,
+    "area_m2": 18369,
+    "note": "만선 베이스, 최저 경사 25%"
+   },
+   {
+    "name": "야마가",
+    "level": "상급",
+    "length_m": 1039,
+    "vertical_m": 267,
+    "avg_gradient_pct": 26.4,
+    "max_gradient_pct": 50,
+    "area_m2": 42730,
+    "note": "만선 베이스, 최저 경사 15%"
+   },
+   {
+    "name": "레이더스 상단",
+    "level": "최상급",
+    "length_m": 480,
+    "vertical_m": 250,
+    "avg_gradient_pct": 39,
+    "max_gradient_pct": 76,
+    "area_m2": 21360,
+    "note": "만선 베이스, 최저 경사 28%"
+   },
+   {
+    "name": "스피츠 하단",
+    "level": "초급",
+    "length_m": 720,
+    "vertical_m": 128,
+    "avg_gradient_pct": 17.7,
+    "max_gradient_pct": 20,
+    "area_m2": 48000,
+    "note": "설천 베이스, 최저 경사 5%"
+   },
+   {
+    "name": "실크로드 하단",
+    "level": "중급",
+    "length_m": 1714,
+    "vertical_m": 302,
+    "avg_gradient_pct": 17.9,
+    "max_gradient_pct": 27.5,
+    "area_m2": 95194,
+    "note": "설천 베이스, 최저 경사 10%"
+   },
+   {
+    "name": "실크로드 상단",
+    "level": "중급",
+    "length_m": 4386,
+    "vertical_m": 473,
+    "avg_gradient_pct": 14.6,
+    "max_gradient_pct": 26.6,
+    "area_m2": 103178,
+    "note": "설천 베이스, 최저 경사 6.5%"
+   },
+   {
+    "name": "커넥션",
+    "level": "중급",
+    "length_m": 1078,
+    "vertical_m": 156.7,
+    "avg_gradient_pct": 20.9,
+    "max_gradient_pct": 28,
+    "area_m2": 72278,
+    "note": "설천 베이스, 최저 경사 5%"
+   },
+   {
+    "name": "미뉴에트",
+    "level": "상급",
+    "length_m": 1339,
+    "vertical_m": 398,
+    "avg_gradient_pct": 30.6,
+    "max_gradient_pct": 55,
+    "area_m2": 75729,
+    "note": "설천 베이스, 최저 경사 20%"
+   },
+   {
+    "name": "모차르트",
+    "level": "최상급",
+    "length_m": 520,
+    "vertical_m": 90,
+    "avg_gradient_pct": 39.2,
+    "max_gradient_pct": 50,
+    "area_m2": 18200,
+    "note": "설천 베이스, 최저 경사 26.5%"
+   },
+   {
+    "name": "알레그로",
+    "level": "최상급",
+    "length_m": 467,
+    "vertical_m": 171,
+    "avg_gradient_pct": 38.0,
+    "max_gradient_pct": 51,
+    "area_m2": 14286,
+    "note": "설천 베이스, 최저 경사 28.0%"
+   },
+   {
+    "name": "왈츠",
+    "level": "최상급",
+    "length_m": 111,
+    "vertical_m": 14,
+    "avg_gradient_pct": 12.7,
+    "max_gradient_pct": 14,
+    "area_m2": 1182,
+    "note": "설천 베이스, 최저 경사 4.5%"
+   },
+   {
+    "name": "카덴자",
+    "level": "최상급",
+    "length_m": 252,
+    "vertical_m": 72,
+    "avg_gradient_pct": 29.4,
+    "max_gradient_pct": 60,
+    "area_m2": 4085,
+    "note": "설천 베이스, 최저 경사 23.7%"
+   },
+   {
+    "name": "폴카",
+    "level": "최상급",
+    "length_m": 428,
+    "vertical_m": 158,
+    "avg_gradient_pct": 38.3,
+    "max_gradient_pct": 50,
+    "area_m2": 24899,
+    "note": "설천 베이스, 최저 경사 22.5%"
+   }
+  ],
+  "features": [
+   {
+    "k": "slope",
+    "n": "폴카",
+    "x": 0.1416,
+    "y": 0.3033,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "미뉴에트",
+    "x": 0.1843,
+    "y": 0.2634,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "안단테",
+    "x": 0.2297,
+    "y": 0.2474,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "알레그로",
+    "x": 0.2057,
+    "y": 0.3073,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "왈츠",
+    "x": 0.2244,
+    "y": 0.3232,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "모차르트",
+    "x": 0.2564,
+    "y": 0.2753,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "카덴자",
+    "x": 0.1656,
+    "y": 0.3591,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "실크로드 상단",
+    "x": 0.0748,
+    "y": 0.2913,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "실크로드 하단",
+    "x": 0.1175,
+    "y": 0.5898,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "레이더스",
+    "x": 0.4594,
+    "y": 0.4549,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "프리웨이",
+    "x": 0.5224,
+    "y": 0.419,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "스피츠 하단",
+    "x": 0.2286,
+    "y": 0.6536,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "커넥션",
+    "x": 0.3686,
+    "y": 0.6935,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "이스턴",
+    "x": 0.4423,
+    "y": 0.7095,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "루키힐",
+    "x": 0.4888,
+    "y": 0.6975,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "이스턴 하단",
+    "x": 0.4423,
+    "y": 0.7949,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "야마가",
+    "x": 0.5785,
+    "y": 0.6377,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "파노라마",
+    "x": 0.6132,
+    "y": 0.6656,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "썬다운",
+    "x": 0.6704,
+    "y": 0.6097,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "터보",
+    "x": 0.6319,
+    "y": 0.6935,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "서역기행",
+    "x": 0.7174,
+    "y": 0.5331,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "웨스턴",
+    "x": 0.7003,
+    "y": 0.5682,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "하모니",
+    "x": 0.0962,
+    "y": 0.4565,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "곤도라",
+    "x": 0.2735,
+    "y": 0.4725,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "크루저",
+    "x": 0.4567,
+    "y": 0.5507,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "무주 익스프레스",
+    "x": 0.4925,
+    "y": 0.5826,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "코러스",
+    "x": 0.1587,
+    "y": 0.7095,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "에코",
+    "x": 0.2212,
+    "y": 0.759,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "쌍쌍",
+    "x": 0.3739,
+    "y": 0.7334,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "스쿨버스",
+    "x": 0.3205,
+    "y": 0.8053,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "보트",
+    "x": 0.422,
+    "y": 0.7119,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "요트",
+    "x": 0.4583,
+    "y": 0.7039,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "lift",
+    "n": "라이너",
+    "x": 0.5946,
+    "y": 0.6457,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "스키학교 강습장",
+    "x": 0.296,
+    "y": 0.8094,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "레이더스 하단",
+    "x": 0.4875,
+    "y": 0.5321,
+    "i": 0,
+    "src": "manual"
+   },
+   {
+    "k": "slope",
+    "n": "서역기행 하단",
+    "x": 0.625,
+    "y": 0.7773,
+    "i": 0,
+    "src": "manual"
+   }
+  ],
+  "note": "제원: /ski/slope_lift.asp. 지도 이미지는 HTTP로도 제공"
+ },
+ "o2": {
+  "page": "https://www.o2resort.com/SKI/slope.jsp",
+  "images": [
+   {
+    "url": "https://www.o2resort.com/common/images/ski/slope_img02.jpg",
+    "label": "슬로프맵",
+    "hashed": false,
+    "hotlink": true,
+    "local": "offmaps/o2-0.jpg",
+    "width": 680,
+    "height": 471
+   }
+  ],
+  "links": [],
+  "specs": [
+   {
+    "name": "드림1",
+    "level": "초급",
+    "length_m": 556.0,
+    "vertical_m": 51.0,
+    "width_m": 92.0,
+    "avg_gradient_pct": 9.0
+   },
+   {
+    "name": "드림2",
+    "level": "초급",
+    "length_m": 963.0,
+    "vertical_m": 112.0,
+    "width_m": 48.0,
+    "avg_gradient_pct": 12.0
+   },
+   {
+    "name": "헤드",
+    "level": "중급",
+    "length_m": 1155.0,
+    "vertical_m": 178.0,
+    "width_m": 33.0,
+    "avg_gradient_pct": 15.0
+   },
+   {
+    "name": "해피",
+    "level": "중급",
+    "length_m": 2144.0,
+    "vertical_m": 388.0,
+    "width_m": 31.0,
+    "avg_gradient_pct": 18.0
+   },
+   {
+    "name": "글로리1",
+    "level": "상급",
+    "length_m": 561.0,
+    "vertical_m": 172.0,
+    "width_m": 33.0,
+    "avg_gradient_pct": 31.0
+   },
+   {
+    "name": "글로리2",
+    "level": "상급",
+    "length_m": 628.0,
+    "vertical_m": 172.0,
+    "width_m": 83.0,
+    "avg_gradient_pct": 27.0
+   },
+   {
+    "name": "글로리3",
+    "level": "상급",
+    "length_m": 3256.0,
+    "vertical_m": 526.0,
+    "width_m": 39.0,
+    "avg_gradient_pct": 19.0
+   },
+   {
+    "name": "패션1",
+    "level": "최상급",
+    "length_m": 1057.0,
+    "vertical_m": 380.0,
+    "width_m": 37.0,
+    "avg_gradient_pct": 36.0
+   },
+   {
+    "name": "패션2",
+    "level": "최상급",
+    "length_m": 735.0,
+    "vertical_m": 234.0,
+    "width_m": 37.0,
+    "avg_gradient_pct": 32.0
+   },
+   {
+    "name": "첼린지1",
+    "level": "최상급",
+    "length_m": 582.0,
+    "vertical_m": 225.0,
+    "width_m": 41.0,
+    "avg_gradient_pct": 32.0
+   },
+   {
+    "name": "첼린지2",
+    "level": "최상급",
+    "length_m": 807.0,
+    "vertical_m": 369.0,
+    "width_m": 39.0,
+    "avg_gradient_pct": 41.0
+   },
+   {
+    "name": "첼린지3",
+    "level": "최상급",
+    "length_m": 753.0,
+    "vertical_m": 37.0,
+    "width_m": 51.0,
+    "avg_gradient_pct": 40.0
+   }
+  ]
+ }
+}
